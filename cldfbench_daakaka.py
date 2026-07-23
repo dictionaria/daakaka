@@ -1,14 +1,35 @@
-from collections import ChainMap
-import pathlib
 import re
+import shutil
+import pathlib
+import mimetypes
+import urllib.request
+from collections import ChainMap
 
+from clldutils.path import md5
 from pydictionaria.sfm_lib import Database as SFM, Entry
 from pydictionaria import sfm2cldf
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 
-PC_PATTERN = re.compile('illustrations/(?P<stem>[^\.]+)\.txt')
-GE_PATTERN = re.compile('\$(?P<term>[a-z1-3][a-z]*)')
+PC_PATTERN = re.compile(r'illustrations/(?P<stem>[^.]+)\.txt')
+GE_PATTERN = re.compile(r'\$(?P<term>[a-z1-3][a-z]*)')
+
+
+def _download(oid, bsid, target, md5sum=None):
+    if (md5sum and target.exists() and md5(target) != md5sum) or (not target.exists()):
+        url = f'https://cdstar.eva.mpg.de/bitstreams/{oid}/{bsid}'
+        print(url)
+        urllib.request.urlretrieve(url, target)
+
+
+def download(d, md5sum, spec):
+    for key in {'original', 'thumbnail', 'web'}:
+        tdir = d / spec['objid']
+        tdir.mkdir(exist_ok=True, parents=True)
+        fname = spec[key]
+        if fname:
+            _download(
+                spec['objid'], fname, tdir / fname, md5sum=md5sum if key == 'original' else None)
 
 
 def preprocess(entry):
@@ -59,19 +80,12 @@ class Dataset(BaseDataset):
 
     def cmd_download(self, args):
         """
-        Download files to the raw/ directory. You can use helpers methods of `self.raw_dir`, e.g.
-
-        >>> self.raw_dir.download(url, fname)
+        download the media from cdstar to raw/media
         """
-        pass
+        for md5sum, spec in self.etc_dir.read_json('cdstar.json').items():
+            download(self.raw_dir / 'media', md5sum, spec)
 
     def cmd_makecldf(self, args):
-        """
-        Convert the raw data to a CLDF dataset.
-
-        >>> args.writer.objects['LanguageTable'].append(...)
-        """
-
         # read data
 
         md = self.etc_dir.read_json('md.json')
@@ -92,10 +106,7 @@ class Dataset(BaseDataset):
 
         examples = sfm2cldf.load_examples(self.raw_dir / 'examples.sfm')
 
-        if (self.etc_dir / 'cdstar.json').exists():
-            media_catalog = self.etc_dir.read_json('cdstar.json')
-        else:
-            media_catalog = {}
+        media_catalog = self.etc_dir.read_json('cdstar.json')
 
         # preprocessing
 
@@ -116,9 +127,7 @@ class Dataset(BaseDataset):
                 cldf_log=cldf_log)
 
             # postprocess
-
-            for item in media:
-                item['Description'] = 'Copyright by Tio Bang'
+            media = list(self.iter_media(media))
 
             # cldf schema
 
@@ -159,3 +168,41 @@ class Dataset(BaseDataset):
         args.writer.objects['SenseTable'] = senses
         args.writer.objects['ExampleTable'] = examples
         args.writer.objects['media.csv'] = media
+
+    def iter_media(self, media):
+        """
+        Yield rows for MediaTable.
+
+        - Copy from raw/media to cldf/media,
+        - add items for thumbnail and web scale
+        - adapt Download_URL to local file url.
+        """
+        def _make_item(p):
+            return dict(
+                ID=md5(p),
+                Name=p.name,
+                Description='Copyright by Tio Bang',
+                Media_Type=mimetypes.guess_type(p.name)[0],
+                Download_URL=f'{p.relative_to(self.cldf_dir)}',
+                Language_ID='bpa',
+                size=p.stat().st_size,
+            )
+
+        for item in media:
+            comps = item['Download_URL'].unsplit().split('/')
+            objid = comps[-2]
+            fname = comps[-1]
+            p = self.raw_dir / 'media' / objid / fname
+            assert p.exists()
+            target = self.cldf_dir / 'media' / objid / fname
+            target.parent.mkdir(exist_ok=True, parents=True)
+            shutil.copy(p, target)
+            yield _make_item(target)
+
+            for name in ['thumbnail', 'web']:
+                p = p.parent / f'{name}.jpg'
+                if p.exists():
+                    target = self.cldf_dir / 'media' / objid / p.name
+                    target.parent.mkdir(exist_ok=True, parents=True)
+                    shutil.copy(p, target)
+                    yield _make_item(target)

@@ -17,7 +17,7 @@ SN000015,a liana which only grows close to the sea,adoprop,,,LIANA [2388],2388,l
 SN000016,"a wind from South East, which blows in december and cools the climate",adu,,,,,adu.wind,,,climate,,"South East win, hem i stap mekem ples i kolkol mo i fres long manis Disemba"
 SN000017,victory leaf; ti plant,ae,,,,,victory.leaf,,"Codyline terminalis, Codiaeum variegatum",plants,,nanggaria
 SN000018,island,aelan,,,ISLAND [622],622,island,,,,,
-SN000019,a liana species,akrep,,,,,liana.species,bffd530fd16727714b8300fd0d879017,,plants,,wan kaen rop
+SN000019,a liana species,akrep,,,,,liana.species,0ff0cb90fce70d61f426c07d89799c22 ; bffd530fd16727714b8300fd0d879017 ; eecfd044bc2765f3912d2e34c68a862f,,plants,,wan kaen rop
 SN000020,cross,akuor,,,,,cross,,,,,krosem
 SN000021,well,ale,,,,,well,,,,,
 SN000022,[second person singular possessive],am,,,,,$2sg.poss,,,,,
@@ -44,9 +44,9 @@ SN000042,leave,aot,,,LEAVE [1752],1752,leave,,,,,
 SN000043,shore crab,ap,,,,,shore.crab,,,fauna ; aquatic creatures,,blak krab
 SN000044,a tree or post for fastening a pig for a ceremony,apas,,,,,pig.post,,,custom,,tri blong fasem pig long hem
 SN000045,"ship, boat",LX000001,,,SHIP [740],740,ship,,,,,sip
-SN000046,"canoe, lit. native boat",LX000002,,,CANOE [1970],1970,,2e581b20c84471798b30c2e6085b21e5,,craft ; custom,,kenu
+SN000046,"canoe, lit. native boat",LX000002,,,CANOE [1970],1970,,08552201d1d6219b6ddea6daf7a00264 ; 2e581b20c84471798b30c2e6085b21e5 ; ad8fb362d3d89ad1bfe101bdec81db97,,craft ; custom,,kenu
 SN000047,1000 Vatu note,LX000002,,,,,,,,,,pepa blong 1000 Vatu
-SN000048,fire,apyang,,,FIRE [221],221,fire,e5670f5b25f2667496dcd859f86c5f48,,food,,faea
+SN000048,fire,apyang,,,FIRE [221],221,fire,3763ac682a7e23ceb843b18f9e8467cb ; 902d2d9f843875f09378a79c38e65fa4 ; e5670f5b25f2667496dcd859f86c5f48,,food,,faea
 SN000049,bush fire,apyang_evin,,,,,bush.fire,,,climate,,bus faea
 SN000050,taboo fire,apyang_yu,,,,,,,,,,tabu faea
 SN000051,place,ar,,,PLACE (POSITION) [723],,place,,,,,ples
@@ -60,7 +60,7 @@ SN000058,rope,atyo,,,ROPE [1218],1218,rope,,,craft,,rop (we oli tanem)
 SN000059,lawyer cane; rattan,LX000003,,,RATTAN [2497],2497,rattan,,,plants ; house,,"loaken, navula"
 SN000060,"vine, rope, liana, line",aua,,,,,vine,,,plants,,rop blong wan plan
 SN000061,ghost crab,aup,,,,,ghost.crab,,,fauna ; aquatic creatures,,waet krab
-SN000062,mountain apple,ave,,,,,mountain.apple,ae0fdb3070f929203ca721337ead6f53,,plants ; food,,nakavika
+SN000062,mountain apple,ave,,,,,mountain.apple,1af608c9f5392d93d3dcb248c0f49caa ; a00323bace69093ed71e0f7f1595364e ; ae0fdb3070f929203ca721337ead6f53,,plants ; food,,nakavika
 SN000063,a liana,awes,,,LIANA [2388],2388,liana,,,plants,,wan rop
 SN000064,[third person dual possessive],aya,,,,,$3d.poss,,,,,
 SN000065,brain,ayup,,,BRAIN [1583],1583,brain,,,body,,bren
@@ -76,7 +76,7 @@ SN000074,pumpkin,bamken,,,PUMPKIN [864],864,pumpkin,,,plants,,bamken
 SN000075,open one's mouth,banga,,,,,open.mouth,,,body,,openem maot
 SN000076,play; have a good time; engage in leisure activities,bangbang,,,PLAY [1413],1413,play,,,,,pleple
 SN000077,whirlwind,bangyap,,,,,whirlwind,,,climate,,wael win
-SN000078,mosquito,bankyen,,,MOSQUITO [1509],1509,mosquito,36c52d8b0ee9eaf8c1348b875bb19ebd,,fauna,,moskito
+SN000078,mosquito,bankyen,,,MOSQUITO [1509],1509,mosquito,36c52d8b0ee9eaf8c1348b875bb19ebd ; c345d84511c6e377ef96fa9536a0f24f ; ebd294cd4ff8f1a6958ed26b9f004985,,fauna,,moskito
 SN000079,banner,bannar,,,,,banner,,,,,
 SN000080,"hull of the coconut palm, which contains its fruits as long as they are small",bao,,,,,coconut.hull,,,,,pat blong kokonas we i kaverem ap ol yang frut blong hem
 SN000081,dance,bapan,,,,,dance,,,custom,,danis
@@ -113,7 +113,7 @@ SN000111,slope,belor,,,,,slope,,,,,saed blong hil blong go daon
 SN000112,trick; magic,LX000008,,,,,trick,,,custom,,"trik, majik"
 SN000113,node,bepane,,,,,node,,,plants,,ples long wan plan we yu save brekem ol lif
 SN000114,guide,beti,,,LEAD (GUIDE) [43],,guide,,,,,gaed
-SN000115,island cabbage,betivyo,,,,,island.cabbage,3214cc65eeacef7e06ee2611a0aaf07f,,plants ; food,,aelan kabis
+SN000115,island cabbage,betivyo,,,,,island.cabbage,3214cc65eeacef7e06ee2611a0aaf07f ; 4cb12c398a8a0b116d1fa3ab8e76c746 ; e6ddcc05f202f67600218b9bf8db1762,,plants ; food,,aelan kabis
 SN000116,plant,bevyap,,,PLANT (SOMETHING) [1486],,plant,,,plants ; house,,"kaverem, planem"
 SN000117,beach,bewuon,,,,,beach,,,climate,,sanbij
 SN000118,body of,bi-,,,BODY [1480],1480,body.of,,,,,
@@ -125,7 +125,7 @@ SN000123,when,bili_na,,,WHEN [1238],1238,when,,,,,taem we
 SN000124,when?,LX000009,,,WHEN [1238],1238,when,,,,,wanem taem?
 SN000125,"a species of tree close to Ficcus gibbosa, with edible leaves",bilip,,,,,bilip.tree,,,plants,,"brata blong nambalanggo, oli kakae"
 SN000126,"a plant similar to \emph{Ficus gibbosa}, with inedible leaves",bilye,,,,,fig.plant,,,plants,,brata blong nambalanggo (oli no kakae lif blong hem)
-SN000127,shark,bimesyu,,,SHARK [1110],1110,shark,698f7d3d9c0363183a60604ffa14a6d1,,fauna ; aquatic creatures,,sak
+SN000127,shark,bimesyu,,,SHARK [1110],1110,shark,08d1c69724d448185deb71b9cb14056e ; 698f7d3d9c0363183a60604ffa14a6d1 ; d32e033681427109ad4dbbdfc3c3ed60,,fauna ; aquatic creatures,,sak
 SN000128,body,bip,,,BODY [1480],1480,body,,,body,,bodi
 SN000129,"laziness, tiredness",bip_mermer_1,,,,,laziness,,,,,bodi i les
 SN000130,die,bip_mermer_2,,,DIE [1494],1494,,,,,,i ded
@@ -139,7 +139,7 @@ SN000137,"(his, her) buttocks",bity,,,BUTTOCKS [834],834,buttocks,,,body,,ass (b
 SN000138,"brother, friend",bivian,,,FRIEND [1325] ; BROTHER (OF MAN) [559],,brother ; friend,,,family,,"brata, fren"
 SN000139,two-lined bream,bivian_se_merwowo,,,,,,,,fauna ; aquatic creatures,,wan kaen snapa wetem tufala straep long saed blong bodi blong hem
 SN000140,place something (e.g. leaves) over a fire to dry it,bivili,,,,,smoke,,,,,sakem long faea blong i kam sopsop
-SN000141,"fence; pen (area surrounded by a fence, e.g. to keep pigs)",biyep,,,FENCE [1690],1690,fence,8cbb23d88770e344cacc5aa99fc505c5,,house,,fanis
+SN000141,"fence; pen (area surrounded by a fence, e.g. to keep pigs)",biyep,,,FENCE [1690],1690,fence,8cbb23d88770e344cacc5aa99fc505c5 ; dcb0014be6dfae4806f7144ac3ee37ad ; ddd3917a4098f10ba670cfecf2a072ba,,house,,fanis
 SN000142,deaf,biyo,,,DEAF [996],996,deaf,,,body,,sora fas
 SN000143,blanket,blanket,,,BLANKET [806],806,blanket,,,,,
 SN000144,whimbrel,boa,,,,,whimbrel,,Numenius phaeopus,fauna ; birds,,wan pijin blong solwota wetem longfala maot
@@ -164,7 +164,7 @@ SN000162,rubbish heap; the proper place to dispose of rubbish,borsyuk,,,,,rubbis
 SN000163,striped surgeonfish,borvi,,,,,str.surgeonfish,,,fauna ; aquatic creatures,,renbofis (strongskin)
 SN000164,a traditional cudgel which is carried on a string over the shoulder,borwemedaa,,,,,club,,,custom,,nalnal we yu hangem long solda
 SN000165,bone ; bone,bosi_1,,,BONE [1394],1394,bone,,,body,,bun
-SN000166,tool for scooping a coconut out of its shell; copra chisel ; copra.chisel,bosi_1,,,,,copra.chisel,312d29c5303d5457851076460d42dea0,,coconut,,skru
+SN000166,tool for scooping a coconut out of its shell; copra chisel ; copra.chisel,bosi_1,,,,,copra.chisel,312d29c5303d5457851076460d42dea0 ; 7c66e86c4009318d9e0a5b400be23a21 ; fab18c891cc690d6adad0f756ba4257d,,coconut,,skru
 SN000167,bone of,bosi_2,,,,,bone.of,,,,,
 SN000168,boss,boss,,,,,boss,,,,,
 SN000169,cat,bosu,,,CAT [1208],1208,cat,,,fauna,,puskat
@@ -172,13 +172,13 @@ SN000170,boat,bot,,,BOAT [1844],1844,boat,,,,,
 SN000171,firebrand; piece of burning wood,botingis,,,,,firebrand,,,food,,stik faea
 SN000172,an abandoned field; an old garden,bototo,,,,,abandoned.field,,,,,wan garen we i olfala finis
 SN000173,southern strikebill,bowa,,,,,,,,fauna ; birds,,wan kaen pijin
-SN000174,worm; insect,bowa_1,,,INSECT [620],620,worm,d746f2b970e260c13a6fb0c94eecaa11,,fauna,,bebet
+SN000174,worm; insect,bowa_1,,,INSECT [620],620,worm,adcd57bd03a7c988c0d3287358b68fe4 ; d746f2b970e260c13a6fb0c94eecaa11 ; fe11457cd0fdd6962158bc3dc21fda85,,fauna,,bebet
 SN000175,box fish and similar,bowop,,,,,box.fish,,,fauna ; aquatic creatures,,bokis fis
 SN000176,bury,bowop_1,,,BURY [1719],1719,bury,,,,,berem
 SN000177,porcupinefish,bowop_sini_wemu,,,,,porcupinefish,,,fauna ; aquatic creatures,,"balongfis, nilfis"
 SN000178,pheasant dove,boyep,,,,,pheasant.dove,,,fauna ; birds,,wan kaen pijin: longfala tel
 SN000179,brown,braon,,check ps!,BROWN [2409],2409,brown,,,,,
-SN000180,hurricane,brongis,,,,,hurricane,9b191c740bdfbb41e20529d24956d61b,,climate,,ariken
+SN000180,hurricane,brongis,,,,,hurricane,205e475bfb572a932c699818b222a4d4 ; 67e2637820ebb4e9f5b738f3357ec485 ; 9b191c740bdfbb41e20529d24956d61b,,climate,,ariken
 SN000181,smell,bu,,,,,smell,,,,,smel (blong hem)
 SN000182,back of,bu_1,teve,,BACK (PART) [2323],,back.of,,,,,baksaed blong hem
 SN000183,book,buk,,,BOOK [963],963,book,,,,,
@@ -241,7 +241,7 @@ SN000239,a magic device for underwater travel,bweebwi,,,,,magic.submarine,,,cust
 SN000240,limpet,bweedaeng,,,,,,,,,,wan kaen sel we i fas long ol ston
 SN000241,reef crab,bweeliyep,,,,,reef.crab,,,fauna ; aquatic creatures,,rif krab
 SN000242,trocha,bweeyaa,,,,,,,,fauna ; aquatic creatures,,troka
-SN000243,cave,bwele,,,CAVE [1155],1155,cave,791ce50e42e9d24f7452660692e6fc53,,climate,,kev
+SN000243,cave,bwele,,,CAVE [1155],1155,cave,791ce50e42e9d24f7452660692e6fc53 ; a7608addee15a9b44d838250e871c54d ; b6dbfd3d87398ec126985af5f4d518d3,,climate,,kev
 SN000244,the half of a coconut shell which looks like a face,bwelem,,,,,coconut.half,,,plants ; coconut,,haf blong sel blong kokonat we i gat wan fes blong hem
 SN000245,leaf (branch) of a palm tree or similar,bwenges,,,BRANCH [1531],1531,branch,,,plants,,han
 SN000246,nail (of a finger or toe),bwengi,,,FINGERNAIL OR TOENAIL [1896],,nail,,,body,,sel fingga
@@ -258,7 +258,7 @@ SN000256,pejorative for 'head' (literally: 'a big specimen of a head'),bweti_kor
 SN000257,stem of tree fern,LX000013,,,,,tree.fern.stem,,,plants,,stampa blong blak palm
 SN000258,(at the conclusion of a story) and this is why...,LX000014,,,,,this.is.why,,,,,(long en blong wan stori) hem ia nao from wanem...
 SN000259,"rock, literally: 'a big specimen of a stone'",bweti_vyor,,,ROCK [668],668,rock,,,,,bigfala ston
-SN000260,butterfly,bwii_1,,,BUTTERFLY [1791],1791,butterfly,ee67956c7c2b8efe2f3349ed36537fc1,,fauna,,bataflae
+SN000260,butterfly,bwii_1,,,BUTTERFLY [1791],1791,butterfly,81f27020e006e8792b12384b2565e83b ; ee67956c7c2b8efe2f3349ed36537fc1 ; fad108ec788b3bd946349693b5c7f1a9,,fauna,,bataflae
 SN000261,close the eyes ; close.eyes,bwii_2,,,CLOSE THE EYES [2211],,close.eyes,,,body,,sarem ae
 SN000262,pray; say grace ; say.grace,bwii_2,,,PRAY [24],24,say.grace,,,custom,,"gres, pre"
 SN000263,blind,bwii_3,,,BLIND [1653],1653,blind,,,body,,blaen
@@ -273,7 +273,7 @@ SN000271,mouth,bwilin_pwe,,,MOUTH [674],674,mouth,,,,,maot blong hem
 SN000272,her/ his anus (literally: 'hole of her/ his feces'),bwilin_syen,,,,,anus.$3sg.poss,,,body,,as blong hem
 SN000273,throw; sling,bwiline,,,THROW [1456],1456,throw,,,,,"troem, slingim"
 SN000274,throw something away,bwilisyaane,,,,,throw.away,,,,,sakem i lus
-SN000275,banded rail,bwilya,,,,,rail,68b0bf1b1f13b3fa74e1841d0534575c,,fauna ; birds,,nambilak
+SN000275,banded rail,bwilya,,,,,rail,68b0bf1b1f13b3fa74e1841d0534575c ; c38a8e5b91390c241b4f23d9b87bf0f4 ; cc647c601f02e47ae17038ef7b6da85e,,fauna ; birds,,nambilak
 SN000276,seawater pool,bwilyo,,,,,pool.of.seawater,,,space,,pul blong solwota
 SN000277,kitchen hut,bwinyap,,,KITCHEN [1365],1365,kitchen,,,house,,kijen
 SN000278,pass under; go into,bwis,,,,,pass.under,,,space,,pas
@@ -283,14 +283,14 @@ SN000281,buttocks,bwity,,,BUTTOCKS [834],834,ass,,,body,,as
 SN000282,blink,bwiwikrum,,,BLINK [1655],1655,blink,,,body,,blink
 SN000283,(of a roof) diagonal bamboo poles which carry the thatch slabs made of sago palm leaves,bwiwo,,,,,roof.poles,,,house,,ol bambu we ol taj i sidaon long hem
 SN000284,song ; song,bwye,,,SONG [1096],1096,song,,,custom,,singsing
-SN000285,slit.drum ; slit drum,bwye,,,,,slit.drum,d6842018463563eabccbed9bb21f83e1,,,,tamtam
+SN000285,slit.drum ; slit drum,bwye,,,,,slit.drum,86409f1325eb5e84f88c43bb6a79e891 ; c4917197896dece7801efa2315aab737 ; d6842018463563eabccbed9bb21f83e1,,,,tamtam
 SN000286,plant,bya,,epenthetic p,PLANT (SOMETHING) [1486],,plant,,,plants ; house,,planem
-SN000287,hawk,byaa,,,HAWK [307],307,hawk,aa7b15142043698fa6f9606c9aa645b0,,fauna ; birds,,pijin blong kakae faol
+SN000287,hawk,byaa,,,HAWK [307],307,hawk,0c339df73af14db3a3bbaf11d1daf343 ; 0c77dbd3fdbeb562f1b8d66653b76e5f ; aa7b15142043698fa6f9606c9aa645b0,,fauna ; birds,,pijin blong kakae faol
 SN000288,bag,byaek,,,BAG [2468],2468,bag,,,,,
 SN000289,circumcision,byakvi,,,CIRCUMCISION [393],393,circumcision,,,custom,,circumcision
 SN000290,elevated platform; bed; bench,byar,,,BED [1663] ; BENCH [2584],,platform,,,house,,floa
-SN000291,platform of a copra oven on which the copra is smoked,LX000015,,,,,copra.bed,da24a9268c0c2975d0206c240b687852,,coconut,,kopra bed
-SN000292,lightning,byata,,,LIGHTNING [1654],1654,lightning,44fe9f2657b9df99a88b0b2dfe659b26,,climate,,tanda
+SN000291,platform of a copra oven on which the copra is smoked,LX000015,,,,,copra.bed,47e343c991f500535d25913ed107f9f9 ; da24a9268c0c2975d0206c240b687852 ; dab0d08e4a0120867b78d89470af1c8b,,coconut,,kopra bed
+SN000292,lightning,byata,,,LIGHTNING [1654],1654,lightning,3baf4375de68fd5199da8b454dc9d7ca ; 44fe9f2657b9df99a88b0b2dfe659b26 ; f05eab351446b8335518c2531cf8927b,,climate,,tanda
 SN000293,be perpendicular to something; cross,byavya,,,,,be.perpendicular,,,,,krosem
 SN000294,praying mantis,byayup,,,,,,,,fauna,,wan insekt we i kakae ol lif
 SN000295,depth; a place far below the reference point,byun,,,DEPTH [2534],2534,depth,,,space,,dip ples
@@ -398,7 +398,7 @@ SN000396,stone; throw stones or sticks at someone,ebu,,,,,stone,,,,,stonem
 SN000397,wing,ebya,,,WING [1257],1257,wing,,,body ; fauna ; food,,wing
 SN000398,tail (of a bird),ebyalun_syen,,,,,bird.tail,,,,,tel (blong wan pijin)
 SN000399,eyelashes (literally: 'wing of the eye'),ebyaon_myar,,,EYELASH [1540],1540,eyelashes,,,body,,gras blong eye
-SN000400,moon ; moon,ebyate,,,MOON [1313],1313,moon,d0abe3726fa73da512c0b7ee9fbb8d3f,,climate,,mun
+SN000400,moon ; moon,ebyate,,,MOON [1313],1313,moon,4bf2d52048a5d668625a5f7f9516ce6f ; d0abe3726fa73da512c0b7ee9fbb8d3f ; ec47af12aedcb32dd4b985762cb46567,,climate,,mun
 SN000401,month,ebyate,,,MONTH [1370],1370,,,,,,manis
 SN000402,take; carry,edi,,,CARRY [700] ; TAKE [1749],,take,,,,,karem
 SN000403,no,ee,,,NO [1269],1269,no,,,,,no
@@ -409,11 +409,11 @@ SN000407,no; I won't,eki,,,NO [1269],1269,no,,,,,mi no wantem
 SN000408,vehicle,ekukuo,,,VEHICLE [2549],2549,vehicle,,,craft,,"trak, moto, paskel"
 SN000409,a rope which is fastened to a wild cane spear in a spear throwing competition,ekulum,,or akulum,,,wild.cane.rope,,,,,rop blong sakem wael ken
 SN000410,exchange,ekuokuo,,,EXCHANGE [2509],2509,exchange,,,,,iksjenis
-SN000411,a short post planted in the ground and with a sharpened end used to remove the fibrous husk of a coconut,ekyen,,,,,dehusking.post,7d8e6787b217c928b0324418e7c82632,,craft ; coconut,,wud we oli yusum blong skinim kokonat
+SN000411,a short post planted in the ground and with a sharpened end used to remove the fibrous husk of a coconut,ekyen,,,,,dehusking.post,00c9827c0a27be2151c6ade605ff8b0e ; 75c517b0a66e909dbe13ea1bd22c9679 ; 7d8e6787b217c928b0324418e7c82632,,craft ; coconut,,wud we oli yusum blong skinim kokonat
 SN000412,dig (a single hole),eli,,,DIG [1418],1418,dig,,,,,digim
 SN000413,[diminutive],-eli,,,,,$dim,,,,,
 SN000414,generation,elingling,,,,,generation,,,family,,generesen
-SN000415,house,em,,,HOUSE [1252],1252,house,a8bcddfc3fcacf1c73ceeb5e20b37693,,house,,haos
+SN000415,house,em,,,HOUSE [1252],1252,house,30fdfe8152174dd312032896ae8f19f5 ; a8bcddfc3fcacf1c73ceeb5e20b37693 ; ca7eb0bc2dbbe352955731ad5102540d,,house,,haos
 SN000416,[second person singular possessive],-em,,,,,$2sg.poss,,,,,
 SN000417,a taboo house or nakamal,em_yo,,mwe yo,,,,,,,,"tabu haos, nakamal"
 SN000418,triton trumpet,emyadu,,,,,triton.trumpet,,,fauna ; aquatic creatures,,pupu sel
@@ -438,7 +438,7 @@ SN000436,the first one,enswaan,,,,,,,,,,fes wan
 SN000437,eat something for the first time,entupuosane,,,,,,,,,,festaem blong kakae wan samting
 SN000438,[first person plural exclusive possessive],enyem,,,,,$1pl.ex.poss,,,,,blong mitufala
 SN000439,honeyeater (a kind of bird),ep,,,,,honeyeater,,,fauna ; birds,,longfala maot
-SN000440,tooth,ep_1,,,TOOTH [1380],1380,tooth,0f0ee5fefa8ae44fc9bb5387116597d2,,body,,tut
+SN000440,tooth,ep_1,,,TOOTH [1380],1380,tooth,0f0ee5fefa8ae44fc9bb5387116597d2 ; 38172a05e7e657c67377958635c1f718 ; bb940a5ce7108a0972713fd370d2e794,,body,,tut
 SN000441,reef crab,epmir,,,,,reef.crab,,Atergatopsis,fauna ; aquatic creatures,,rif crab
 SN000442,bible,epupuop,,,,,Bible,,,,,Baibol
 SN000443,[first person plural inclusive object],er,,,,,$1pl.in.ob,,,,,yumi
@@ -457,7 +457,7 @@ SN000455,"either of two long posts in the middle of two opposing walls, supporti
 SN000456,shorter posts around the walls and in the corners of a house,etep_vyaven,,,,,short.post,,,house,,post blong ol wol mo kona
 SN000457,at the sea,etes,,,,,at.the.sea,,,space ; climate,,long solwota
 SN000458,"a traditional club, used to kill pigs and for fight, usually adorned with a carved face",eteta,,,CLUB [1763],1763,club,,,custom,,nalnal
-SN000459,broom made of the ribs of coconut leaves,etewes,,,BROOM [245],245,broom,471ca5d3c8562429fd785532136ee903,,craft,,brum
+SN000459,broom made of the ribs of coconut leaves,etewes,,,BROOM [245],245,broom,3e31562750357cad8f312f35c7935c9e ; 471ca5d3c8562429fd785532136ee903 ; c0a0c70692ee321700fa016153527504,,craft,,brum
 SN000460,"the final horizontal beam underneath each of the edges of a roof, keeping of rain drops from the wall",etumtum_wetii,,,,,,,,house,esyapsyap_wetii,wan wud long ruf we i mekem se bambae ol drop long ren i jam daon lowe long haos
 SN000461,a bundle of coconuts,eveli_vyos,,,,,coconut.bundle,,,,,bandel kokonas
 SN000462,even,even,,"word classes, loans",,,even,,,,,
@@ -471,16 +471,16 @@ SN000469,either of the poles that connect an outrigger to a canoe,eweta,,,,,outr
 SN000470,beams of a roof parallel to the long side of a hut,ewewe,,,,,roof.beams,,,house,,longfala wud we i sidaon long ol post blong haos
 SN000471,example,example,,,,,example,,,,,
 SN000472,[interjection],ey,,,,,$intj,,,,,
-SN000473,white eye,eya,,,,,white.eye,25fea1ddf6feee215b0a722d9fb9f439,,fauna ; birds,,nalaklak
+SN000473,white eye,eya,,,,,white.eye,25fea1ddf6feee215b0a722d9fb9f439 ; b599a97bc77df4f700a55f9f4a409398 ; b7368a33d38fc27ff549bc62a44628c2,,fauna ; birds,,nalaklak
 SN000474,[third person dual possessive],-eya,,,,,$3d.poss,,,,,
-SN000475,knife,eye,,,KNIFE [1352],1352,knife,46d7d8f7871d311d05662abba401261c,,craft,,naef
+SN000475,knife,eye,,,KNIFE [1352],1352,knife,26f5f80ec5f934a2f233fdb51a408e00 ; 46d7d8f7871d311d05662abba401261c ; 7c2baca23ff61d31794b9b01ff0ffe72,,craft,,naef
 SN000476,"something to listen to, like a radio",eyungyungta,,suggested by Donatien,,,,,,,,"samting blon lesen, olsem redio"
 SN000477,family,famili,,,FAMILY [194],194,family,,,,vyale,
 SN000478,first,fes,,"the position of this adjective is in Bislama, that is prenominal, instead of postnominal as usual in Daakaka.",FIRST [728],728,first,,,,,
 SN000479,phone,fon,,,TELEPHONE [1379],1379,phone,,,,,
 SN000480,fry,franem,,,FRY [991],991,fry,,,,,
 SN000481,football,futbol,,,,,football,,,,,
-SN000482,green lizard,gaa,,,,,green.lizard,0abf981322f8b47bc1f7269adae30acd,,fauna,,grin.lised
+SN000482,green lizard,gaa,,,,,green.lizard,0abf981322f8b47bc1f7269adae30acd ; 63865d80a45137a0b33ae47d4a9f9a84 ; b1dc40f14c7e0730ae3347a8f7237dfb,,fauna,,grin.lised
 SN000483,a star which indicates that it will be morning soon,gaakaa,,,,,gaakaa.star,,,climate,,nem blong wan sta we hem i soem se kolosap delaet i kam tru i no long taem
 SN000484,noisefully gathering spit before spitting out,gaapus,,,,,gather.spit,,,body,,mekem saon bifo we yu spit aot
 SN000485,wipe; (to) towel,gae,,,WIPE [1454],1454,rub,,,body,,"waepem, rabem"
@@ -488,7 +488,7 @@ SN000486,"any bony or claw-like extremities, like the legs of a crab or insect o
 SN000487,government,gavman,,,GOVERNMENT [815],815,government,,,,,
 SN000488,dry,LX000024,,,DRY [1398],1398,dry,,,,,drae
 SN000489,be like,ge,,,,,be.like,,,,,olsem
-SN000490,flying fox,gee,,,,,flying.fox,bff3a949401bf3c53038db49f9b12fe4,,fauna,,flaeng fokis
+SN000490,flying fox,gee,,,,,flying.fox,5ed1021f5d49c38d777a280516a20e09 ; bff3a949401bf3c53038db49f9b12fe4 ; f4cedaeb8492aa6dce5725b81b0e207e,,fauna,,flaeng fokis
 SN000491,bottom; end; remains,gee_1,,,BOTTOM [690] ; END (OF SPACE) [742] ; REMAINS [838],,bottom.of,,,plants,,"botom, en"
 SN000492,ray,gee_ne_tes,,,,,ray,,Dasyatidae,fauna ; aquatic creatures,,flaeng fokis blong solwota
 SN000493,bat,gee_virvir,,,BAT [1793],1793,bat,,,,,smol flaeng fokis
@@ -525,7 +525,7 @@ SN000523,grab; squeeze,gomu,,,SQUEEZE [1414],1414,grab,,,,,holem
 SN000524,be blocked ; be.blocked,gon,,,,,be.blocked,,,,,i fas
 SN000525,be overwhelmed; have too much on one's hands ; be.overwhelmed,gon,,,,,be.overwhelmed,,,,,gat wok long fulap samting
 SN000526,use a split piece of bamboo or a forked stick to pluck a fruit from a tree,gote,,,,,pluck,,,food,,stikim fruit wetem wan wud o bambu we i fok
-SN000527,red ant,goyor,,,,,red.ant,76e86913f1a607abb357073573f4c6fa,,fauna,,anis (i no kakae man)
+SN000527,red ant,goyor,,,,,red.ant,0ba2251dc973d248601e9b70d583c8a9 ; 76e86913f1a607abb357073573f4c6fa ; ce9f3e4cdc29af7b51ad9c8cb5bbfd91,,fauna,,anis (i no kakae man)
 SN000528,grasshopper,grasopa,,,GRASSHOPPER [607],607,grasshopper,,,,,
 SN000529,rib,grip,,,RIB [801],801,rib,,,,,rip
 SN000530,clean (reduplication),gu-kuone,,,,,$redup-clean,,,,,
@@ -653,7 +653,7 @@ SN000651,head,kor,,,HEAD [1256],1256,head,,,,,
 SN000652,obstinacy; stubbornness,kor_yasyas,,,,,,,,,,stronghed
 SN000653,someone who is notoriously stubborn and obstinate ; stubborn.person,kor_yasyas,,check English,,,stubborn.person,,,,,
 SN000654,hurry; be quick,korkor,,,HURRY [754],754,$res.hurry,,,,,hariap
-SN000655,sweetsop,korosol,,,,,,132f4fb13cdd1cc1e1d49551cacc9137,,plants,,korosol
+SN000655,sweetsop,korosol,,,,,,132f4fb13cdd1cc1e1d49551cacc9137 ; 5310abf82f73b2fa60cc9a9cd536ada8 ; 582ab39f153c719ec67415800df5dddc,,plants,,korosol
 SN000656,spotted porcupine fish or similar ; porcupine.fish,korosol,,,,,porcupine.fish,,Diodonidae,fauna ; aquatic creatures,,"nilfis, balongfis"
 SN000657,thunder,koruuruu,,,THUNDER [1150],1150,thunder,,,climate,,tanda
 SN000658,expel,kosyaane,,vertreiben ; kupsyaane: sakem blong i lus,,,expel,,,,,ronem aot
@@ -668,7 +668,7 @@ SN000666,grate,kuku,,,,,grate,,,food,,skrasem
 SN000667,good [resultative suffix],-kukuone,,"gyeskukuone (work carefully), gumkukuone (holem gud), kyeskukuone (wasem gud), warkukuone (talem gud)",,,$res.good,,,,,mekem i gud
 SN000668,surround (reduplication),ku-kyu,,,,,$redup-surround,,,,,
 SN000669,round,kukyur,,,ROUND [1395],1395,round,,,,,raon
-SN000670,dog,kuli_1,,,DOG [2009],2009,dog,935b239195852d215cb4c8a18ed8d04c,,fauna,,dog
+SN000670,dog,kuli_1,,,DOG [2009],2009,dog,861b8fc219858ee3f2cc779c66e01c24 ; 935b239195852d215cb4c8a18ed8d04c ; e6e9f4c297a1732d064ff291063c379f,,fauna,,dog
 SN000671,edible part (of a plant),kuli_2,,,,,edible.part,,,plants,,kakae (blong wan plan)
 SN000672,a soft layer of flesh inside a young coconut which is eaten after its juice has been drunk,kuli_vyos,,,,,coconut.flesh,,,food,,kakae blong wan yang kokonas
 SN000673,tuber of swamp taro,kuli_webir_ten,,,,,taro.tuber,,,food,,kakae blong wota taro
@@ -693,7 +693,7 @@ SN000691,throw something away,kupsyaane,,bwilisyaane (sakem blong i lus),,,throw
 SN000692,nose,kus,,,NOSE [1221],1221,nose,,,body,,nus
 SN000693,nose of,kus-,,,,,nose.of,,,,,
 SN000694,nosebleed,kus_liplip,,,,,nosebleed,,,body,,blad i ron long nus
-SN000695,silver-eared honeyeater (bird),kuskus,,,,,honeyeater,2ebbce5ba398a8b516215a0cabdc7463,,fauna,,kuskus
+SN000695,silver-eared honeyeater (bird),kuskus,,,,,honeyeater,178353d8dea6b965ef7ebc097a4d86b4 ; 2ebbce5ba398a8b516215a0cabdc7463 ; b61fb7d71c15647586c0b13d56c77dfe,,fauna,,kuskus
 SN000696,"sway, move from side to side",kuu,,,SWAY [573],573,sway,,,,,muv
 SN000697,look for,kuwo,,,LOOK FOR [1468],,look.for,,,,,lukaotem
 SN000698,out [resultative suffix],-kuwu,,,,,$res.out,,,,,
@@ -735,14 +735,14 @@ SN000733,last,laswan,,reparse (didn't exist before),LAST (FINAL) [1529],,last,,,
 SN000734,marry,le,,,MARRY [203],203,marry,,,custom,,mared
 SN000735,stem of,le-,,,,,stem.of,,,,,
 SN000736,wedding,lean,,,WEDDING [1259],1259,wedding,,,,,mared
-SN000737,palmtree,lebekuu,,,,,palmtree,ee831c290f76c3ad2b908bce270cda29,,plants,,pamtri
+SN000737,palmtree,lebekuu,,,,,palmtree,60f7e3392bb4d20931fe44c544ac8da3 ; add302045d2543bfde590a392d97710a ; ee831c290f76c3ad2b908bce270cda29,,plants,,pamtri
 SN000738,indian coral tree,ledaa,,,,,coral.tree,,,plants,,narara
 SN000739,a tree similar to the Indian coral tree,ledera,,,,,ledera.tree,,,plants,,fren blong narara
 SN000740,tree; wood; wooden stick,lee,,,TREE [906] ; WOOD [1803],,tree,,,plants,,"wud, tri ; tri"
 SN000741,cross,lee_buowuo,,,CROSS [1367],1367,cross,,,,,kros
 SN000742,any of the beams of a roof parallel to the long side of the house,lee_byavya,,,BEAM [1132],1132,beam,,,,,longfala wud blong haos we ruf i silip antap long hem
 SN000743,song of circumcision,leevi,,check,,,song.of.circumcision,,,,,singsing blong sekumsision?
-SN000744,tree (fern),LX000025,,,,,tree.fern,ceafc423a92cf9bb208a6bf2b74b09f8,,plants,,blak palm
+SN000744,tree (fern),LX000025,,,,,tree.fern,4d0f543b47afff16250e38419a903a38 ; c504f83c27dc5647459fd7baab865c4a ; ceafc423a92cf9bb208a6bf2b74b09f8,,plants,,blak palm
 SN000745,chestnut tree,lemap,,,CHESTNUT TREE [1009],,chestnut.tree,,,plants,,stampa blong namambe
 SN000746,mase tree,lemase,,,,,,,,plants,,stampa blong brata blong nambalanggo
 SN000747,puzzle tree,lemedaa,,,,,puzzle.tree,,Kleinhovia hospita,plants,,stampa blong namatal
@@ -760,17 +760,17 @@ SN000758,tree,levyuk,,"check English (frut blong hem i glue, blak)",,,levyuk.tre
 SN000759,the lower part of a banana plant,lewaa,,,,,lower.banana.stem,,,plants,,haf blong stampa blong banana we i stap daon
 SN000760,kava plant,lewedrame,,,,,,,,plants ; food,,stampa blong kava
 SN000761,a tree species,leweebwis,,,,,tree.species,,,plants,,nakarambus
-SN000762,weka plant,leweka,,,,,,42c12af3d578a515af379b84848aef3e,,plants,,stampa blong lif laplap
+SN000762,weka plant,leweka,,,,,,2d2bb458c1dff367574013bf5ba7f538 ; 42c12af3d578a515af379b84848aef3e ; 616729800b2a4306bb6970849cc7ffd4,,plants,,stampa blong lif laplap
 SN000763,spiny chiton,lewep_1,,,,,spiny.chiton,,,fauna ; aquatic creatures,,strongbak
 SN000764,pandanus,lewep_2,,,PANDANUS [469],469,pandanus,,,plants,,pandanas
 SN000765,poisonwood tree,lewes,,,,,,,,,,stampa blong naolasi
 SN000766,plant (kava),lewewedrame,,,,,kava.plant,,,plants,,stampa blong kava
-SN000767,bamboo,lewewo,,,BAMBOO [1927],1927,bamboo,b7e3f9c407cbdc5911ae2abfd86055b1,,plants,,bambu
+SN000767,bamboo,lewewo,,,BAMBOO [1927],1927,bamboo,45a115625e54da4e9f48aa80787e6f5d ; a6c4b8e01fab9c5d4df513c232e463ad ; b7e3f9c407cbdc5911ae2abfd86055b1,,plants,,bambu
 SN000768,tree,li-,,,TREE [906],906,tree,,,,,
 SN000769,the entire plant,libilip,,,,,bilip.tree,,,plants,,stampa blong tri ia
 SN000770,"a plant similar to \emph{Ficus gibbosa}, with inedible leaves ; plant.of.bilye",libilye,,,,,plant.of.bilye,,,,,brata blong nambalanggo (oli no kakae lif blong hem)
 SN000771,liar ; liar,libilye,,,,,liar,,,,,man blong kiaman
-SN000772,owl,lii,,,OWL [735],735,owl,a4246a7e9ca6cbb1967229a75cc683b6,,fauna ; birds,,hoknaet
+SN000772,owl,lii,,,OWL [735],735,owl,2a656c0db467bcabf1c2df827337f400 ; a4246a7e9ca6cbb1967229a75cc683b6 ; b2b8b10df3854cc7c563fc50f794db2e,,fauna ; birds,,hoknaet
 SN000773,be drunk,lili,,,DRUNK [1463],1463,be.drunk,,,food,,drong
 SN000774,back [resultative suffix],-lili,,,,,$res.back,,,,,
 SN000775,stone; a hard single seed of a fruit,lilisi,,,STONE (OF FRUIT) [1762],,seed.of,,,plants,,sid
@@ -810,7 +810,7 @@ SN000808,the fifth rank,lokvyaru,,,,,fifth.rank,,,custom,,namba faef rang
 SN000809,longtail lizard,longlong,,,,,longtail.lizard,,,fauna,,longtel lised
 SN000810,soft; weak,looloo,,yuk looloo,SOFT [1856] ; WEAK [1601],,soft ; weak,,,food,,sopsop
 SN000811,hospital,lopital,,,HOSPITAL [616],616,hospital,,,,,
-SN000812,breadfruit tree,lowotop,,,BREADFRUIT [2371],2371,breadfruit.tree,3f3d3d5f0abaabdcda62fb5bde12aec8,,plants,,stampa blong bredfrut
+SN000812,breadfruit tree,lowotop,,,BREADFRUIT [2371],2371,breadfruit.tree,3f3d3d5f0abaabdcda62fb5bde12aec8 ; d481cbe21ba90e5a44adc4eb9de7de83 ; fb3d97e64602be3b99048181d391a1bf,,plants,,stampa blong bredfrut
 SN000813,a traditional rite,lu,,,,,lu.rite,,,,,wan tabu kastom
 SN000814,be brutal,lu_1,,Serial Verbs,,,be.brutal,,,,,meksave
 SN000815,tree,lu-,,,TREE [906],906,tree,,,,,
@@ -845,7 +845,7 @@ SN000843,coconut palm,LX000032,,,COCONUT [970],970,coconut,,,plants ; coconut,,s
 SN000844,[possessive classifier one],m-,,,,,$cl1,,,,,
 SN000845,[realis],-m,,,,,$real,,,,,
 SN000846,[realis],ma,,,,,$real,,,,,
-SN000847,emerald dove,maa_1,,,DOVE [1853],1853,dove,0495987f94b2b506b8f5e2ad04d91a50,,fauna ; birds,,sotleg
+SN000847,emerald dove,maa_1,,,DOVE [1853],1853,dove,0495987f94b2b506b8f5e2ad04d91a50 ; ae1d27e488e69322f5d335bf2089b84e ; af34d1a8afbe5f81f6b91c1d31297264,,fauna ; birds,,sotleg
 SN000848,do,maa_2,,*maa ding,,,,,,,,do
 SN000849,harm someone; treat someone badly,maawane,,,,,spoil,,,,,spoelem
 SN000850,his/her/its back,mad,,,BACK [1291],1291,back,,,body,,bak blong hem
@@ -860,7 +860,7 @@ SN000858,a species of small bananas growing in tight bundles,LX000033,,,,,banana
 SN000859,mother,mama,,,MOTHER [1216],1216,mother,,,,,
 SN000860,"a mat made of coconut leaves, where two times two leaves are woven together and then the two mats are joined in the middle",mamesi,,check paradigm,MAT [195],195,mat,,,craft,,mat we oli joinem long medel
 SN000861,male,man,,,MALE [1553],1553,male,,,,,
-SN000862,mango,mango,,,MANGO [2398],2398,mango,f3aea64e46743343b5d5a682ac331554,,,,mango
+SN000862,mango,mango,,,MANGO [2398],2398,mango,9e9ef93330d76c0439f6e822cbe5287a ; ad1cbc3c9cfd11e80fc15bd6f71d313c ; f3aea64e46743343b5d5a682ac331554,,,,mango
 SN000863,money,mani,,,MONEY [1559],1559,money,,,,,
 SN000864,Tahitian chestnut,map,,,,,Tahition.chestnut,,,plants ; food,,namambe
 SN000865,(of a wound) heal,map_1,,,,,heal,,,,,kam gud (wan soa)
@@ -872,10 +872,10 @@ SN000870,must,mas,,,MUST [971],971,must,,,,,
 SN000871,a tree species close to Ficcus gibbosa,mase,,,,,tree.species,,,plants,,"brata blong nambalanggo, oli kakae"
 SN000872,master; white man,masta,,,MASTER [383],383,master,,,,,
 SN000873,dolphin,maulumbeta,,"attributed to CVC, related to the term for ""breadfruit""",DOLPHIN [1479],1479,dolphin,,,fauna ; aquatic creatures,,dolfen
-SN000874,cassava; manioc; yuca,mayuk,,,CASSAVA [925] ; MANIOC [927],,cassava,d1216cd88e10cf7881527a13c0ed68bb,,plants,,manyok
+SN000874,cassava; manioc; yuca,mayuk,,,CASSAVA [925] ; MANIOC [927],,cassava,2b7da789ebbf7a1124326ae1ef387b8f ; 8fc3767430fd6a15f44eb5f4d0eec2fa ; d1216cd88e10cf7881527a13c0ed68bb,,plants,,manyok
 SN000875,come,me_1,,,COME [1446],1446,come,,,space,,kam
 SN000876,jump,mea,,,JUMP [1829],1829,jump,,,,,jam
-SN000877,twin,meap,,,TWINS [1005],1005,twin,3c9c7be0e04081fe45961ddaf9672515,,,,twin
+SN000877,twin,meap,,,TWINS [1005],1005,twin,242560577d06dc1e27959758b78a003b ; 3c9c7be0e04081fe45961ddaf9672515 ; f8b94824d82ff4351518a078b7fe7783,,,,twin
 SN000878,cold,meas,,,COLD (OF WEATHER) [2483],,cold,,,climate,,kolkol
 SN000879,grandchild,meby-,,,GRANDCHILD [1617],1617,grandchild,,,family,,
 SN000880,grandchild,mebyu,,,GRANDCHILD [1617],1617,grandchild,,,family,,smol bubu
@@ -904,7 +904,7 @@ SN000902,free living giant clam,memelip,,,,,giant.clam,,Tridacna,fauna ; aquatic
 SN000903,(of relatives) be taboo; respect,memeo,,,,,be.taboo.for,,,,,"i tabu long, rispektem, honorem"
 SN000904,level; even,memeop,,*or ma memeop,,,level,,,,,(long wan ples) i level
 SN000905,funny,mena,,,,,funny,,,,,fani
-SN000906,imperial pidgeon,menbuo,,,,,imperial.pidgeon,055836510118cb320d505e29172a539a,,fauna ; birds,,wan kaen pijin
+SN000906,imperial pidgeon,menbuo,,,,,imperial.pidgeon,055836510118cb320d505e29172a539a ; 2380030c20fc8688f61cc506776086e9 ; 91f6e5ccd1c3b24e1efe6db6e9b86814,,fauna ; birds,,wan kaen pijin
 SN000907,done,menok,,,,,done,,,food,,dan
 SN000908,sweat,menur,,,PERSPIRE OR SWEAT [2458],,sweat,,,body,,swet
 SN000909,incubator bird,meo,,,,,incubator.bird,,,fauna ; birds,,namalau
@@ -1030,7 +1030,7 @@ SN001028,with,myane,,,WITH [1340],1340,with,,,,,wetem
 SN001029,sore,myanok,,,SORE [51],51,sore,,,body,,soa
 SN001030,bump; abscess,myanokep,,,,,abscess,,,body,,boila
 SN001031,swordfish,myantung,,,,,swordfish,,,fauna ; aquatic creatures,,sofis
-SN001032,volcano,myaop,,,VOLCANO [2291],2291,volcano,487682a90958c5ebf47356fcba8cc0f9,,climate,,volkeno
+SN001032,volcano,myaop,,,VOLCANO [2291],2291,volcano,1e7be3ea0b3d6e2ee1a9cadcc4c1d0e5 ; 487682a90958c5ebf47356fcba8cc0f9 ; 5b501ce8923ce72e0b2fba6cd67e0d05,,climate,,volkeno
 SN001033,throat,myaor,,myaor ane nye,THROAT [1346],1346,throat,,,body,,trot
 SN001034,heavy,myap,,,HEAVY [1210],1210,heavy,,,,,hevi
 SN001035,watch,myar_1,,,WATCH [1650],1650,watch,,,,,lukluk
@@ -1106,7 +1106,7 @@ SN001104,need,nidim,,,NEED (SOMETHING) [2339],,need,,,,,
 SN001105,hide,nii,,,HIDE (CONCEAL) [602],,hide,,,,,haed
 SN001106,nail,nil,,,,,nail,,,,,
 SN001107,spirit,nin_meuan,,,,,spirit,,,,,speret
-SN001108,lizard,nip,,,LIZARD [632],632,lizard,03b4f6cc1a12fc6b82a24e5cff67ed90,,fauna,,"lised, gecko"
+SN001108,lizard,nip,,,LIZARD [632],632,lizard,03b4f6cc1a12fc6b82a24e5cff67ed90 ; 4093907315142023410a10ebdb9ae321 ; b2bfee6f4252974884d46fa9573f4212,,fauna,,"lised, gecko"
 SN001109,flat,nip_1,misii,,FLAT [1633],1633,flat,,,,,"tin, flat"
 SN001110,reef lizardfish,nip_ane_tes,,,,,,,,fauna ; aquatic creatures,,lisadfis
 SN001111,wet,nirnir,,,WET [1726],1726,wet,,,,,wetwet
@@ -1393,7 +1393,7 @@ SN001391,secondary school,secondaire,,,,,secondary.school,,,,,
 SN001392,listen,sedaeng,,,LISTEN [1608],1608,listen,,,,,lesen
 SN001393,raise a weapon (in one hand) to hit someone,sedisi,,check English,,,raise.weapon,,,,,pulum bak wan samting (olsem ston o naef) blong kilim wan man
 SN001394,size (of a wood),see,,,,,size,,,,,saes (blong wan wud)
-SN001395,kingfisher,seebwiyo,,,KINGFISHER [2444],2444,kingfisher,4adf30a3d902cc3bcabb7946ca59e349,,fauna ; birds,,"nasiko, longmaot"
+SN001395,kingfisher,seebwiyo,,,KINGFISHER [2444],2444,kingfisher,07ec125b943638ec357c6e6635e2537e ; 4adf30a3d902cc3bcabb7946ca59e349 ; 889b40be313ffc5113374630d11506f8,,fauna ; birds,,"nasiko, longmaot"
 SN001396,colors applied to face and body; make-up,seepisya,,,,,make.up,,,,,kala (we i kalarem fes o bodi)
 SN001397,place in the sun for drying,seeyaane,,seene yan yaa ; could be: see yaa ne,,,dry,,,,,hangem long waea o putum long graon blong san i hitim blong i drae
 SN001398,stink,sek,,,SMELL (STINK) [1587],,stink,,,food,,sting
@@ -1614,15 +1614,15 @@ SN001612,tired,taet,,,TIRED [1757],1757,tired,,,,,
 SN001613,surgeonfish or similar,tak_1,,,,,surgeonfish,,,fauna ; aquatic creatures,,strongskin
 SN001614,"[demonstrative, proximal]",-tak,,,,,$dem.prox,,,,,
 SN001615,hang,takee,,,,,hang,,,,,hangem
-SN001616,sago palm,tako,,,SAGO PALM [2372],,sago.palm,a21ab20b3e99bb51c94d6a39f8629ed4,,plants ; house,,natanggura
+SN001616,sago palm,tako,,,SAGO PALM [2372],,sago.palm,939811bd9a7b1f68eb4ba73baabdf439 ; a21ab20b3e99bb51c94d6a39f8629ed4 ; a29bba68da56653a6bb62bc8fd3e624b,,plants ; house,,natanggura
 SN001617,straighten,takokuone,,,,,straighten,,,,,klinim
 SN001618,cut something loose,takote,,,,,cut.loose,,,,,katem i foldaon
 SN001619,cut something loose,takuwu,,,,,cut.loose,,,craft,takote,katem i foldaon
 SN001620,"after (a period of time, an event)",tali,,,AFTER [1685],1685,,,,,,afta (wan samting we i hapen)
 SN001621,belly; stomach,tam,,,BELLY [1251] ; STOMACH [819],,belly,,,body,,bel
-SN001622,an insect with a crooked back that lives in holes in the ground,tamadu,,"finish entry: you have to say: tukate madun te kup and kill the insect. If you kill the insect without this procedure, your back will become just as crooked as the bug's back.",,,tamadu.insect,487d1baf79e88e1eb9c6d314ac450829,,fauna,,tamadu
+SN001622,an insect with a crooked back that lives in holes in the ground,tamadu,,"finish entry: you have to say: tukate madun te kup and kill the insect. If you kill the insect without this procedure, your back will become just as crooked as the bug's back.",,,tamadu.insect,487d1baf79e88e1eb9c6d314ac450829 ; dcdab17aaa7084d1d0cefff2e2ec685f ; edc8cb04cfa869d6e2def0d3a10b0806,,fauna,,tamadu
 SN001623,customary mask,tamake,,,MASK [2005],2005,mask,,,custom,,kastom mask
-SN001624,tomato,tamat,,letamat (Stock),TOMATO [986],986,tomato,a864a7d57d00da4defee9c0bd8cc2c2c,,plants,,tometo
+SN001624,tomato,tamat,,letamat (Stock),TOMATO [986],986,tomato,2075eb620c7ff2cf8d11806dd117173f ; a7720824a4f62eb554f4fa271773693c ; a864a7d57d00da4defee9c0bd8cc2c2c,,plants,,tometo
 SN001625,fat; gluttonous,tamyes_1,,,FAT (OBESE) [1279],,fat,,,body,,bigbel
 SN001626,fatso,tamyes_2,,,,,,,,,,man we i fatfat
 SN001627,sunfish,tamyes_3,,,,,sunfish,,,fauna ; aquatic creatures,,"raonfis, sunfis"
@@ -1855,7 +1855,7 @@ SN001853,hit a tamtam,tyuptyup,,,,,hit.tamtam,,,,,kilim tamtam
 SN001854,tuesday,Tyuste,,,TUESDAY [1695],1695,Tuesday,,,,,Tjusde
 SN001855,kill (several people),tyuveni,,,,,,,,,,kilim ded
 SN001856,giant clam (encased in rock); coral clam,LX000063,,,,,,,,,,natalae
-SN001857,coconut grater,LX000064,,,,,coconut.grater,69e77e18438f253cfa765e21c3170c2b,,food ; coconut,,"skras coconas, greta"
+SN001857,coconut grater,LX000064,,,,,coconut.grater,34be28220e375bf643d0440911b5e022 ; 69e77e18438f253cfa765e21c3170c2b ; df69a3aa1635238d9611d080f2cee174,,food ; coconut,,"skras coconas, greta"
 SN001858,"add a point or blade to a stick (e.g. of an axe, arrow etc.)",LX000065,,,,,add.point,,,,,"putum wan sap samting long wan stik, olsem wan akis, aro etc."
 SN001859,leak ; leak,LX000066,,,,,leak,,,,,i brok mekem se wota i save kam afsaed
 SN001860,go up in flames; erupt [of the volcano]; be inflamed [of body parts],LX000066,,,,,,,,,,faerem ap
@@ -1988,7 +1988,7 @@ SN001986,unicornfish,LX000085,,,,,unicornfish,,,fauna ; aquatic creatures,,tawa 
 SN001987,slipper lobster,vyap_1,,,,,slipper.lobster,,,fauna ; aquatic creatures,,flat naura
 SN001988,old woman; respectful reference to an adult woman ; old.woman,LX000086,,,OLD WOMAN [907],,old.woman,,,family,,olfala woman
 SN001989,scorpion fish,LX000086,,,,,,,,,,stonfis (wan fis we i poson)
-SN001990,wood borer,vyar,,,,,wood.borer,3d379d9ff637840aadaa25115bc7a029,,fauna,,bebet blong wud
+SN001990,wood borer,vyar,,,,,wood.borer,0e3108000ee69a9060799d58eaaad627 ; 3d379d9ff637840aadaa25115bc7a029 ; 9ffddfc7ae3242a40d3ea546d5cb6545,,fauna,,bebet blong wud
 SN001991,handle,vyase,,,HANDLE [1254],1254,handle,,,,,handel (blong wan tul)
 SN001992,weave,vyate,,reparse,WEAVE [133],133,weave,,,craft,,wif
 SN001993,woman; wife,vyaven,,,WIFE [1199] ; WOMAN [962],,woman,,,family,,woman
@@ -2026,7 +2026,7 @@ SN002024,[potential marker],we_1,,,,,$pot,,,,,
 SN002025,lie on something,we_2,,,,,lie,,,,,stanap (long wan samting)
 SN002026,fruit of,we_3,,,,,fruit.of,,,,,frut blong
 SN002027,really?,weaki,,,,,really,,,,,tru ya!
-SN002028,taro,webir,,,TARO [351],351,taro,2750e93105ee2fd8b113d22907d31e5f,,plants ; food,,taro
+SN002028,taro,webir,,,TARO [351],351,taro,16285e284ea3824420714b4b089a7195 ; 2750e93105ee2fd8b113d22907d31e5f ; aee2e629e3a513cfb8b34f9243502044,,plants ; food,,taro
 SN002029,swamp taro,webirten,,,,,,,,plants ; food,,wota taro
 SN002030,"a coconut in its earliest stage, without edible or drinkable parts",webosis,,[\textipa{O}],,,young.coconut,,,,,yang kokonat we i no gat kakae mo wota blong hem yet
 SN002031,day,webung,,,DAY (24 HOURS) [1260],,day,,,,,de
@@ -2035,7 +2035,7 @@ SN002033,lined bristletooth (a fish species),webung_vyor_2,,,,,,,Ctenochaetus st
 SN002034,wart,webwes,,,WART [2665],2665,wart,,,body,,ae blong devil (wan sik blong skin)
 SN002035,rice (literally 'ant eggs'),wedeli_es,,we here could be a modal marker,RICE [926],926,rice,,,,,raes ('eg blong anis')
 SN002036,drip,wedewer,,,,,,,,,,dropdrop
-SN002037,kava plant,wedrame,,,,,kava.plant,cc4d3b64995ef991865fd68ad6f429e0,,plants ; food,,kava
+SN002037,kava plant,wedrame,,,,,kava.plant,895862fe3bec5c7da9ab0bccde1c7c57 ; 9db14aeea6e795c5af40ff3c5aa2d125 ; cc4d3b64995ef991865fd68ad6f429e0,,plants ; food,,kava
 SN002038,fruit,wee,,,FRUIT [1507],1507,fruit,,,plants ; food,,frut
 SN002039,lie on something,wee_1,,,,,lie,,,,,silip antap
 SN002040,fruit of the tamanu,wee_vyao,,,,,,,,plants,,frut blong nambakura
@@ -2047,7 +2047,7 @@ SN002045,pebbles; gravel,wemea,,,PEBBLES [961],961,pebbles,,,climate,,ol smolsmo
 SN002046,grapefruit,wemu,,,,,grapefruit,,,plants ; food,,pamplemus
 SN002047,lemon,wemu_kyenkyen,,,,,,,,plants ; food,,laman
 SN002048,grapefruit,wemu_ten,,,,,,,,plants ; food,,pamplemus
-SN002049,pandanus,wep,,,PANDANUS [469],469,pandanus,efcfb744e264faf88213bcff9839ad67,,plants,,pandanas
+SN002049,pandanus,wep,,,PANDANUS [469],469,pandanus,8d88aa1fbc465ee84f73f3d676d74da1 ; eabc4a7312fcf4d955181587fca0172d ; efcfb744e264faf88213bcff9839ad67,,plants,,pandanas
 SN002050,poisonwood,wes,,,,,poisonwood,,,plants,,"naolasi, posentri"
 SN002051,pound something,wesa,,,POUND [354],354,pound,,,food,,ramem
 SN002052,clean,-wesa,,,CLEAN [704],704,clean,,,,,klinim
@@ -2068,7 +2068,7 @@ SN002066,a species of grass,LX000088,,,GRASS [606],606,grass,,,plants,,longfala 
 SN002067,fishhook,weya,,,FISHHOOK [1074],1074,hook,,,food ; craft,,huk (blong hukum fis)
 SN002068,"rib of a palm leaf, especially of the sago palm",wii,,,,,palm.leaf.rib,,,,,bun blong lif blong wan pamtri olsem natanggura
 SN002069,week,wik,,,WEEK [1469],1469,week,,,,,
-SN002070,sea almond; tropical almond; Indian almond,wikye,,,,,sea.almond,3dd494e746cf524e27bf18ecd1c18611,Terminalia catappa,plants ; food,,natavoa
+SN002070,sea almond; tropical almond; Indian almond,wikye,,,,,sea.almond,362526d4de4dfe1f0a06f2adef09d88e ; 3dd494e746cf524e27bf18ecd1c18611 ; e75628b83f96ceba078d65dd4d699c18,Terminalia catappa,plants ; food,,natavoa
 SN002071,rubbish,wilis,,,,,rubbish,,,,,doti
 SN002072,rest your head,wilya,,,,,rest.head,,,,,putum hed long (wan pilo etc) blong silip
 SN002073,peel,wilyakate,,,PEEL [275],275,peel,,,,,pilim
@@ -2197,7 +2197,7 @@ SN002195,"pudding made of starchy vegetables or fruit such as taro, banana or pu
 SN002196,"[demonstrative, distal]",yuk_1,,,,,$dem.dist,,,,,
 SN002197,"demonstrative, distal",-yuk,,,,,dem.dist,,,,,
 SN002198,quiet,yung,,,QUIET [1314],1314,quiet,,,,,kwaet
-SN002199,butterfly fish or similar (including batfish and bannerfish),yungdaa,,,,,butterfly.fish,fd937c9da09ce2cba3c7d25da9dd7b94,,fauna ; aquatic creatures,,bataflae fis
+SN002199,butterfly fish or similar (including batfish and bannerfish),yungdaa,,,,,butterfly.fish,a022a8dd1475e93790759860acb2ba28 ; d6fa1cb9a9fa0b4710d8f3e86b43c0bc ; fd937c9da09ce2cba3c7d25da9dd7b94,,fauna ; aquatic creatures,,bataflae fis
 SN002200,bumphead parrotfish,yungdamyalis,,,,,bumphead,,Bolbometopon muricatum,fauna ; aquatic creatures,,bumphed (wan kaen fis)
 SN002201,be quiet as to not alert someone to one's presence,yungmarmar,,,QUIET [1314],1314,be.quiet,,,,,stap kwaet
 SN002202,be thirsty,yungpan,,,THIRSTY [847],847,be.thirsty,,,food ; body,,tosta
@@ -2209,7 +2209,7 @@ SN002207,be dawn,yuop,,,,,be.dawn,,,climate,,delaet
 SN002208,forget; leave behind,yurmiline,,,FORGET [1523],1523,forget,,,,,fogetem
 SN002209,use,yusum,,,USE (VERB) [2072],,use,,,,,
 SN002210,coconut leaf,LX000093,,,,,coconut.leaf,,,,,lif kokonas
-SN002211,coconut; kopra; coconut palm,LX000094,,classifier: ok ó,COCONUT [970],970,coconut,f48dc3a638c1b44f7150e16ea8d8a07c,,plants ; coconut,,"kokonas, kopra"
+SN002211,coconut; kopra; coconut palm,LX000094,,classifier: ok ó,COCONUT [970],970,coconut,9aa861f899294069466349154cc5b420 ; f48dc3a638c1b44f7150e16ea8d8a07c ; faa2ad60810f5abf715a18160e18e7d8,,plants ; coconut,,"kokonas, kopra"
 SN002212,a kind of cococnut the fruit of which has bright red skin,LX000095,,,,,,,,coconut,,kaen kokonas we skin blong hem i red we i red
 SN002213,"'dry' coconut; a mature coconut with fully developed flesh and a soft, solid kernel instead of juice",LX000096,,,,,,,,coconut,,drae kokonat
 SN002214,cracker,LX000096,,,,,,,,,,biskit

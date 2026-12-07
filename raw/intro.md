@@ -668,7 +668,7 @@ The orthography used for the dictionary and examples follows the standards devel
   
 
 <figure class="img">
-<img src="https://cdstar.eva.mpg.de/bitstreams/EAEA0-730F-4F43-2CC9-0/Vowels.png" title="fig:vowels"/>
+<img src="MediaTable#cldf:682c52101385019dd9592a5991de8e57" title="fig:vowels"/>
 <figcaption>Figure 1</figcaption>
 </figure>
 
@@ -979,14 +979,14 @@ There are some clearly identifiable hierarchically ordered groups, which couldbe
   
 
 <figure class="img" id="fig2">
-<img alt="Taxonomy of plants with stalks or trunks" class="img-thumbnail" src="https://cdstar.eva.mpg.de/bitstreams/EAEA0-AD28-25DB-54CD-0/TaxonomiesLee.png"/>
+<img alt="Taxonomy of plants with stalks or trunks" class="img-thumbnail" src="MediaTable#cldf:01b24d1c73ffbe027f0862f36ce35250"/>
 <figcaption>Figure 2</figcaption>
 </figure>
 
   
 
 <figure class="img" id="fig3">
-<img alt="Taxonomy of vines" class="img-thumbnail" src="https://cdstar.eva.mpg.de/bitstreams/EAEA0-9CCD-6094-EC44-0/TaxonomiesAua.png"/>
+<img alt="Taxonomy of vines" class="img-thumbnail" src="MediaTable#cldf:e5225f9cb6a132c001fd2464b7404800"/>
 <figcaption>Figure 3</figcaption>
 </figure>
 

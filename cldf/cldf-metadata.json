@@ -19,13 +19,13 @@
         {
             "rdf:about": "https://github.com/dictionaria/daakaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "v2.0-1-g9342ee3",
+            "dc:created": "v2.0-2-g8662d45",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.4-7-g0ba8d387753",
+            "dc:created": "v5.4",
             "dc:title": "Glottolog"
         }
     ],

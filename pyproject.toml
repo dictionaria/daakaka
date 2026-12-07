@@ -7,7 +7,7 @@ name = "cldfbench_daakaka"
 license-files = ["LICENSE"]
 dependencies = [
     "cldfbench[glottolog]",
-    "pydictionaria>=4.0",
+    "pydictionaria>=4.0.0",
     "simplepybtex",
 ]
 dynamic = ["version"]
